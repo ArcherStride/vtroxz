@@ -1,0 +1,12 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+services:
+  pqc-bench:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: pqc-bench-dev
+    volumes:
+      - .:/app
+    environment:
+      - PYTHONPATH=/app/src
+    command: pytest -v
